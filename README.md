@@ -155,7 +155,7 @@ End-to-End Machine Learning Training & Analytics Platform
 
 <div align="center">
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=lukhi-laksh&hide_border=true"/>
+[![GitHub Streak](https://streak-stats.demolab.com/?user=lukhi-laksh&theme=dark)](https://git.io/streak-stats)
 
 </div>
 
