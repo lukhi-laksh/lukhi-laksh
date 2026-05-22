@@ -152,11 +152,6 @@ End-to-End Machine Learning Training & Analytics Platform
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lukhi-laksh&layout=compact&hide_border=true" />
 
 </div>
-
-<div align="center">
-
-[![GitHub Streak](https://streak-stats.demolab.com/?user=lukhi-laksh&theme=dark)](https://git.io/streak-stats)
-
 </div>
 
 ---
