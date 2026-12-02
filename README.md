@@ -1,4 +1,4 @@
-<h1 align="center">Hi there, I'm Laksh Lukhi 👋</h1>
+<h1 align="center">Hi there, I'm Laksh Lukhi</h1>
 <h3 align="center">Deep Learning Engineer | Kaggle Master | Building Production-Grade AI</h3>
 
 <p align="center">
@@ -10,21 +10,21 @@
 
 ---
 
-## 🧠 About Me
+## About Me
 
 I'm a **Deep Learning Engineer** who loves understanding *how* AI works under the hood — not just calling an API, but knowing the math and mechanics behind every layer.
 
-- 🔬 I build **end-to-end ML systems** — from raw data and model training to Dockerized, cloud-deployed inference APIs.
-- 🧩 Deep hands-on experience with neural architectures: **ANN, CNN, RNN, LSTM, GRU, Transformers & the Attention mechanism**.
-- 🤖 Working across **Deep Learning, Generative AI (LLMs, RAG, fine-tuning)** and classical Machine Learning.
-- 🏆 **Kaggle Master** — Global Rank **#4**.
-- 🎓 Pursuing **M.Sc. in Artificial Intelligence & Data Science**.
-- 📫 Reach me at **luxlukhi04@gmail.com**
-- ⚡ Fun fact: I enjoy reverse-engineering model internals until the "black box" stops being a box.
+-  I build **end-to-end ML systems** — from raw data and model training to Dockerized, cloud-deployed inference APIs.
+-  Deep hands-on experience with neural architectures: **ANN, CNN, RNN, LSTM, GRU, Transformers & the Attention mechanism**.
+-  Working across **Deep Learning, Generative AI (LLMs, RAG, fine-tuning)** and classical Machine Learning.
+-  **Kaggle Master** — Global Rank **#4**.
+-  Pursuing **M.Sc. in Artificial Intelligence & Data Science**.
+-  Reach me at **luxlukhi04@gmail.com**
+-  Fun fact: I enjoy reverse-engineering model internals until the "black box" stops being a box.
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 **Languages & Core**
 
@@ -90,21 +90,21 @@ I'm a **Deep Learning Engineer** who loves understanding *how* AI works under th
 
 ---
 
-## 🚀 Featured Projects
+## Featured Projects
 
-### 🔏 [TrueSign](https://github.com/lukhi-laksh/TrueSign) — AI Signature Verification & Forgery Detection
+### [TrueSign](https://github.com/lukhi-laksh/TrueSign) — AI Signature Verification & Forgery Detection
 A **production-grade deep learning system** that classifies handwritten signatures as **genuine or forged**.
-- 🧠 **ResNet-34** CNN (PyTorch) trained on the industry-standard **CEDAR** benchmark dataset.
-- ⚙️ Full ML pipeline: data ingestion → augmentation (OpenCV, Albumentations) → training → evaluation → model push, with a config-driven, artifact-based architecture.
-- ☁️ Real-time inference via **FastAPI**, containerized with **Docker**, and automated **CI/CD** on **Google Cloud Platform** (GCS, Compute Engine, Artifact Registry) with Airflow-orchestrated retraining.
+-  **ResNet-34** CNN (PyTorch) trained on the industry-standard **CEDAR** benchmark dataset.
+-  Full ML pipeline: data ingestion → augmentation (OpenCV, Albumentations) → training → evaluation → model push, with a config-driven, artifact-based architecture.
+-  Real-time inference via **FastAPI**, containerized with **Docker**, and automated **CI/CD** on **Google Cloud Platform** (GCS, Compute Engine, Artifact Registry) with Airflow-orchestrated retraining.
 
 `PyTorch` · `ResNet-34` · `OpenCV` · `FastAPI` · `Docker` · `GCP` · `CI/CD` · `Airflow`
 
-### 🗣️ [Shravan](https://github.com/lukhi-laksh/Shravan) — Voice-First Multilingual AI News Reader
+### [Shravan](https://github.com/lukhi-laksh/Shravan) — Voice-First Multilingual AI News Reader
 *"News that speaks your language — literally."* Accessible news for everyone across **10 Indian languages**.
-- 📰 LLM-based **summarization + translation**, paired with **text-to-speech** and **speech-to-text** pipelines.
-- 🔎 **RAG** question-answering agent powered by **Qdrant** vector search over article embeddings — ask a question, get an answer in the language you asked it.
-- 🛡️ Resilient AI serving: LLM fallback chains, adaptive request chunking, and resumable ingestion — backed by PostgreSQL (Supabase), Redis, and a Next.js front end.
+-  LLM-based **summarization + translation**, paired with **text-to-speech** and **speech-to-text** pipelines.
+-  **RAG** question-answering agent powered by **Qdrant** vector search over article embeddings — ask a question, get an answer in the language you asked it.
+-  Resilient AI serving: LLM fallback chains, adaptive request chunking, and resumable ingestion — backed by PostgreSQL (Supabase), Redis, and a Next.js front end.
 
 `LLMs` · `RAG` · `Qdrant` · `Embeddings` · `TTS/STT` · `Node.js` · `Next.js` · `PostgreSQL`
 
@@ -123,15 +123,15 @@ A **production-grade deep learning system** that classifies handwritten signatur
 
 ---
 
-## 🏆 Achievements
+## Achievements
 
-- 🥇 **Kaggle Master** — Global Rank **#4**
-- 🧠 Built and deployed **end-to-end deep learning systems** on the cloud (not just notebooks)
-- 🎓 **M.Sc. Artificial Intelligence & Data Science** (CGPA 8.9)
+-  **Kaggle Master** — Global Rank **#4**
+-  Built and deployed **end-to-end deep learning systems** on the cloud (not just notebooks)
+-  **M.Sc. Artificial Intelligence & Data Science** (CGPA 8.9)
 
 ---
 
-## 🤝 Let's Connect
+## Let's Connect
 
 <p align="left">
   <a href="https://www.linkedin.com/in/lukhi-laksh/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
