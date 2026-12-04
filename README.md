@@ -110,12 +110,7 @@ A **production-grade deep learning system** that classifies handwritten signatur
 
 ---
 
-## 📊 GitHub Stats & Contributions
-
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=lukhi-laksh&show_icons=true&count_private=true&hide_border=true&title_color=1d4ed8&icon_color=1d4ed8&text_color=4b5563" alt="GitHub Stats"/>
-  <img width="42%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lukhi-laksh&layout=compact&hide_border=true&title_color=1d4ed8&text_color=4b5563&langs_count=8" alt="Top Languages"/>
-</p>
+## GitHub Contributions
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=lukhi-laksh&hide_border=true&ring=1d4ed8&fire=1d4ed8&currStreakLabel=1d4ed8" alt="GitHub Streak"/>
